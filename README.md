@@ -1,6 +1,6 @@
 # 01-fundamentos-nodejs-challenge
 
-Project developed during Rocketseat's NLW event.
+Challenge 1
 
 ## Project Setup
 
@@ -16,6 +16,12 @@ Project developed during Rocketseat's NLW event.
 
   ```bash
   pnpm install
+  ```
+
+- To use process node
+
+  ```bash
+  pnpm i --save-dev @types/node
   ```
 
 - If you don't already have TypeScript installed, first install it as a development dependency:
@@ -36,18 +42,26 @@ Project developed during Rocketseat's NLW event.
 pnpm i prisma -D
 ```
 
-```bash
-pnpm prisma generate
-```
+- To reads your project's schema.prisma file and automatically generates the Prisma Client:
 
-```bash
-pnpm prisma migrate dev
-```
+  ```bash
+  pnpm prisma generate
+  ```
 
-```bash
-pnpm prisma init --datasource-provider SQLite - to run prism with SQLite
-```
+- To run migrations database:
 
-```bash
-pnpm prisma studio - to browse a prism visual localhost
-```
+  ```bash
+  pnpm prisma migrate dev
+  ```
+
+- To run prism with SQLite:
+
+  ```bash
+  pnpm prisma init --datasource-provider SQLite
+  ```
+
+- To browse a prism visual localhost:
+
+  ```bash
+  pnpm prisma studio
+  ```
